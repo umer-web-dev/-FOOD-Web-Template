@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- 
+    ===========================================================
+    nav-bar section
+    =========================================================== 
+    -->
+    <nav class="navbar navbar-expand-lg navbar-light nav-bar">
+      <div class="container">
+        <h3 class="fw-bold text-success">VEGEFOODS</h3>
+        <button
+          class="navbar-toggler border-0 bg-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse lnks" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item xm-2">
+              <a
+                class="nav-link h6 text-dark active text-white"
+                aria-current="page"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link h6 text-dark text-white" href="#">About</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link h6 text-dark text-white" href="#">Services</a>
+            </li>
+            <li class="nav-item mx-2">
+              <a class="nav-link h6 text-dark text-white" href="#">Departments</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle text-dark text-white"
+                href="#"
+                id="navbarDropdownMenuLink"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown link
+              </a>
+              <ul
+                class="dropdown-menu"
+                aria-labelledby="navbarDropdownMenuLink"
+              >
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item mx-3">
+              <button class="btn btn-success">
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                SHOP
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- 
+    ===========================================================
+    header section
+    =========================================================== 
+    -->
+    <div
+      id="carouselExampleSlidesOnly"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item  active carousel-1 carousel-conatiner d-flex justify-content-center align-items-center">
+          <div class="text-center">
+            <h1 class="text-white carousel-data">100% fresh and orignal fruits</h1>
+          <h6 class="text-white carousel-data2">WE DILEVER ORGANIC FRUITS AND VEGETABELS</h6>
+          <button class="btn-success btn">View Details</button>
+          </div>
+        </div>
+        <div class="carousel-item  carousel-2 carousel-conatiner ">
+          <div class="text-center">
+            <h1 class="text-white carousel-data ">We serve fresh vegetabels and fruits</h1>
+          <h6 class="text-white carousel-data2">WE DILEVER ORGANIC FRUITS AND VEGETABELS</h6>
+          <button class="btn-success btn">View Details</button>
+          </div>
+      </div>
+    </div>
+    <!-- 
+    ===========================================================
+    body section
+    =========================================================== 
+    -->
+    <!-- qualities section  -->
+    <div class=" container d-flex flex-wrap justify-content-center align-items-center">
+      <div class=" p-5 text-center">
+        <div class="qualities bg-warning d-flex justify-content-center align-items-center text-white mx-3">
+          <h1 ><i class="fa-regular fa-truck"></i></h1>
+        </div>
+        <h5 class="fw-bold mt-2">FREE SHIPING</h5>
+        <h6 class="text-secondary">On order over $100</h6>
+      </div>
+      <div class=" p-5 text-center">
+        <div class="qualities bg-danger d-flex justify-content-center align-items-center text-white mx-3">
+          <h1 ><i class="fa-solid fa-plate-wheat"></i></h1>
+        </div>
+        <h5 class="fw-bold mt-2">ALWAYS FRESH</h5>
+        <h6 class="text-secondary">On order over $100</h6>
+      </div>
+      <div class=" p-5 text-center"><div class="qualities bg-info d-flex justify-content-center align-items-center text-white mx-3 mx-auto">
+          <h1 ><i class="fa-solid fa-award"></i> </h1>
+        </div>
+        <h5 class="fw-bold mt-2">SUPERIIOR QUALITY</h5>
+        <h6 class="text-secondary">On order over $100</h6>
+      </div>
+      <div class=" p-5 text-center"><div class="qualities bg-secondary d-flex justify-content-center align-items-center text-white mx-3">
+          <h1 ><i class="fa-brands fa-teamspeak"></i></h1>
+        </div>
+        <h5 class="fw-bold mt-2">SUPPORT</h5>
+        <h6 class="text-secondary">On order over $100</h6>
+      </div>
+    </div>
+    <!-- gallery section  -->
+    <div class="container d-flex flex-wrap justify-content-center">
+      <div class="img-container">
+        <img class="images" src="images/img1.jpg" alt="">
+      </div>
+      <div class="img-container text-center">
+        <h2 class="fw-bold text-success mt-5">Vegetables</h2>
+        <h5 class="text-secondary">Protect the health of every home</h5>
+        <button class="btn btn-success my-3">shop Now</button>
+      </div>
+      <div class="img-container">
+        <img class="images" src="images/img2.jpg" alt="">
+      </div>
+      <div class="img-container">
+        <img class="images" src="images/img3.jpg" alt="">
+      </div>
+      <div class="img-container">
+        <img class="images" src="images/img4.jpg" alt="">
+      </div>
+      <div class="img-container">
+        <img class="images" src="images/img5.jpg" alt="">
+      </div>
+    </div>
+    <!-- heaing section  start-->
+     <div class="container-fluid text-center my-5"> 
+         <h5 class="text-success ">Featured Products</h5>
+         <h1 class="fw-bold">Our Products</h1>
+         <h6 class="fst-italic text-secondary">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</h6>
+     </div>
+    <!-- heaing section  end-->
+
+
+    <!-- 
+    ===========================================================
+    products section
+    =========================================================== 
+    -->
+     <div class="container d-flex flex-wrap justify-content-center">
+      <div class="products">
+        <img class="product-img" src="images/product-1.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <div class="products">
+        <img class="product-img" src="images/product-2.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <div class="products">
+        <img class="product-img" src="images/product-3.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <div class="products">
+        <img class="product-img" src="images/product-4.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <div class="products">
+        <img class="product-img" src="images/product-5.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <div class="products">
+        <img class="product-img" src="images/product-6.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <div class="products">
+        <img class="product-img" src="images/product-7.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <div class="products">
+        <img class="product-img" src="images/product-8.jpg" alt="">
+        <h5 class="fw-bold">Bell Pepper</h5>
+        <h6 class="fst-italic text-success">$120,00</h6>
+        <div class="tag">
+                <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+     </div>
+
+
+    <!-- 
+    ===========================================================
+    deals section
+    =========================================================== 
+    -->
+    <div class="container-fluid  my-5 deals-bg">
+      <div class="deals-content py-4 ps-5">
+          <h3 class="text-success fst-italic">Best Price For You</h3>
+          <h1 class="fw-bold">Deal of the day</h1>
+          <h6 class="fst-italic text-secondary">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</h6>
+          <h2 class="mt-4 fw-bold text-success">Spinach</h2>
+          <h3 class="fst-italic">$10 now $5 only</h3>
+          <h2 class="mt-4 fw-bold text-success">Garlic</h2>
+          <h3 class="fst-italic">$15 now $7 only</h3>
+          <button class="btn btn-success mt-4 fw-bold py-2 px-4">Order Now</button>
+      </div>
+    </div>
+
+    <!-- 
+    ===========================================================
+    coustomers section
+    =========================================================== 
+    -->
+
+    <!-- heaing section  start-->
+     <div class="container-fluid text-center my-5"> 
+         <h5 class="text-success ">Featured Products</h5>
+         <h1 class="fw-bold">Our satisfied customer says</h1>
+         <h6 class="fst-italic text-secondary">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</h6>
+     </div>
+    <!-- heaing section  end-->
+<div class="container d-flex flex-wrap justify-content-center">
+  <div class="card1 ">
+    <div class="customer-img">
+      <img src="images/customer 1.jpg" alt="">
+    </div>
+    <div class="card-body">
+      <h5 class="card-title text-center text-success fw-bold">Garreth Smith</h5>
+      <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+      <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+  <div class="card1">
+    <div class="customer-img">
+      <img src="images/customer 2.jpg" alt="">
+    </div>
+    <div class="card-body">
+      <h5 class="card-title text-center text-success fw-bold">Harry</h5>
+      <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+      <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+  <div class="card1">
+    <div class="customer-img">
+      <img src="images/customer 3.jpg" alt="">
+    </div>
+    <div class="card-body">
+      <h5 class="card-title text-center text-success fw-bold">Michel</h5>
+      <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional contenthan the first to show that equal height action.</p>
+      <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+</div>
+
+    <!-- 
+    ===========================================================
+    news-letter section
+    =========================================================== 
+    -->
+    <div class="container-fluid bg-light d-flex flex-wrap  my-5 justify-content-center">
+      <div class="p-5">
+        <h3 class="fw-bold">Subcribe to our Newsletter</h3>
+        <h5 class="fst-italic text-secondary">Get e-mail updates about our latest shops and special offers</h5>
+      </div>
+      <div class="d-flex align-items-center flex-wrap ">
+         <input type="text" class="news-letter mt-2" placeholder="Newsletter">
+         <button class="btn btn-success ms-3 mt-2" type="submit">Submit</button>
+      </div>
+      
+    </div>
+
+    <!-- 
+    ===========================================================
+    footer section
+    =========================================================== 
+    -->
+ <div class="container-fluid d-flex flex-wrap justify-content-center bg-dark pt-5">
+         <div class="footer-content footer-intro">
+          <h2 class="text-success fw-bold ">VEGEFOODS</h2>
+          <h6 class="text-white fw-normal mt-5">A108 Adam Street
+<br>
+New York, NY 535022</h6>
+           <h6 class="text-white fw-normal my-3">
+            Phone: +1 5589 55488 55
+<br>
+Email: info@example.com
+           </h6>
+           <div class="icons-footer">
+          <h1><i class="fa-brands fa-facebook"></i></h1>
+          <h1><i class="fa-brands fa-square-x-twitter"></i></h1>
+          <h1><i class="fa-brands fa-telegram"></i></h1>
+          <h1><i class="fa-brands fa-square-whatsapp"></i></h1>
+        </div>
+
+         </div>
+         
+         <div class="footer-content">
+          <h4 class="fw-bold text-white mb-4">Useful Links</h4>
+          <h6 class="text-white fw-normal fst-italic">
+            Home <br><br>
+About us<br><br>
+Services<br><br>
+Terms of service <br><br>
+Privacy policy
+          </h6>
+         </div>
+         <div class="footer-content">
+          <h4 class="fw-bold text-white mb-4">Our Services</h4>
+          <h6 class="text-white fw-normal ">
+            Web Design <br><br>
+Web Development<br><br>
+Product Management<br><br>
+Marketing<br><br>
+Graphic Design
+          </h6>
+         </div>
+         <div class="footer-content">
+          <h4 class="fw-bold text-white mb-4">Hic solutasetp</h4>
+          <h6 class="text-white fw-normal ">
+            Molestiae accusamus iure<br><br>
+Excepturi dignissimos<br><br>
+Suscipit distinctio<br><br>
+Dilecta<br><br>
+Sit quas consectetur
+          </h6>
+         </div>
+         <div class="footer-content">
+          <h4 class="fw-bold text-white mb-4">Nobis illum</h5>
+          <h6 class="text-white fw-normal ">
+            Ipsam<br><br>
+Laudantium dolorum<br><br>
+Dinera<br><br>
+Trodelas<br><br>
+Flexo
+          </h6>
+         </div>
+      </div>
+      <div class="container-fluid p-3 bg-dark text-white text-center border-top">
+        <h6 class="fst-italic fw-normal text-secondary ">© Copyright Medicio All Rights Reserved</h6>
+        <h6 class="text-secondary" >Designed by BootstrapMade Distributed by ThemeWagon</h6>
+      </div>
+
+
+
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

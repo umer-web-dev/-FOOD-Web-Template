@@ -1,0 +1,148 @@
+.nav-bar{
+    background: linear-gradient(rgba(0,0,0,0.6));
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+.carousel-conatiner{
+    height: 678px;
+    width: 100%;
+}
+.carousel-1{
+    background-image: url(images/carasoule\ 2.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.carousel-2{
+    padding-top: 250px;
+    background-image: url(images/carasoule\ 3.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.carousel-data{
+    font-family:cursive;
+    font-size: 60px;
+}
+.carousel-data2{
+    font-weight: normal;
+    font-family:'Courier New', Courier, monospace;
+    word-spacing: 5px;
+    letter-spacing: 2px;
+    margin: 20px 0;
+}
+.qualities{
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    margin: auto;
+    box-shadow: 0 0 5px 0 rgb(0, 0, 0) inset;
+    transition: all 0.5s;
+}
+.qualities:hover{
+    rotate: 15deg;
+}
+.img-container{
+    height: 310px;
+    width: 310px;
+    margin: 10px;
+    overflow: hidden;
+}
+.images{
+    height: 315px;
+    transition: all 0.3s;
+}
+.images:hover{
+    scale: 1.02;
+}
+.products{
+    height: 280px;
+    width: 240px;
+    box-shadow: 0 0 5px 0 rgb(219, 219, 219);
+    margin: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: all 0.3s
+}
+.product-img{
+    width: 240px;
+    transition: all 0.2s;
+    margin-bottom: 5px;
+}
+.product-img:hover{
+    scale: 1.08;
+}
+.tag{
+    display: none;
+}
+.products:hover .tag{
+    height: 25px ;
+    width: 100px;
+    background-color: black;
+    color: white;
+    position: relative;
+    top: -247px;
+    left: -25px;
+    rotate: -40deg;
+    display: block;
+    transition: all 0.3s;
+}
+.deals-bg{
+    background-image: url(images/bgc.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.customers-container{
+    width: 850px;
+    margin: auto;
+}
+.customer-img{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: auto;
+}
+.customer-img>img{
+    width: 120px;
+}
+.card{
+    border: none;
+    box-shadow: 0 0 5px 0 rgb(199, 199, 199);
+    padding-top: 20px;
+    margin: 0 20px;
+    transition: all 0.3s;
+}
+.card:hover{
+    translate: 0 -10px;
+}
+.news-letter{
+    height: 39px;
+    width: 300px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.footer-content{
+    height: 260px ;
+    width: 230px;
+}
+.footer-intro{
+   width: 300px;
+}
+.icons-footer{
+   height: 70px;
+   width: 250px;
+   align-items: center;
+   border-radius: 20px;
+   display: block;
+   display: flex;
+   color: white;
+   justify-content: center;
+}
+.card1{
+    width: 290px;
+    height: 330px;
+    margin: 10px ;
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 0 5px 0 rgb(188, 188, 188);
+}
